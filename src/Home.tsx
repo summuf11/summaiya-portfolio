@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ChevronDown, ChevronRight, Menu, X, Mail } from 'lucide-react'
+import { ChevronDown, ChevronRight, Menu, X } from 'lucide-react'
 import logoImg from './assets/logo.png'
 import projectBanavo from './assets/project-banavo.png'
 import projectChemflow from './assets/project-chemflow.png'
@@ -410,15 +410,6 @@ export function Home() {
             <p className="footer-subtitle">So that we can talk more about...</p>
 
             <div className="social-links">
-              {/* Email */}
-              {/* <a
-                href="mailto:summaiyafatima854@gmail.com"
-                className="social-btn"
-                aria-label="Send an email"
-                title="Email"
-              >
-                <Mail size={22} />
-              </a> */}
 
               {/* Behance */}
               <a
