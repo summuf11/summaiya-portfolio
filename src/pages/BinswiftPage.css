@@ -469,7 +469,6 @@
    ========================================================================== */
 .binswift-lavender-container {
   background-color: #f4f2ff;
-  border-radius: 28px;
   padding: 56px 44px 44px 44px;
   margin: 24px 0 64px 0;
   box-shadow: 0 12px 36px rgba(124, 92, 252, 0.08);
@@ -526,7 +525,6 @@
 
 .binswift-outcome-card {
   background-color: #f4f2ff;
-  border-radius: 20px;
   padding: 44px 40px;
   box-shadow: 0 8px 24px rgba(124, 92, 252, 0.06);
 }

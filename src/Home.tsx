@@ -411,20 +411,20 @@ export function Home() {
 
             <div className="social-links">
               {/* Email */}
-              <a
+              {/* <a
                 href="mailto:summaiyafatima854@gmail.com"
                 className="social-btn"
                 aria-label="Send an email"
                 title="Email"
               >
                 <Mail size={22} />
-              </a>
+              </a> */}
 
               {/* Behance */}
               <a
-                href="https://www.behance.net"
+                href="https://www.behance.net/summaiyafatima"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="social-btn"
                 aria-label="Behance Profile"
                 title="Behance"
@@ -436,15 +436,29 @@ export function Home() {
 
               {/* Dribbble */}
               <a
-                href="https://dribbble.com"
+                href="https://dribbble.com/summuf_11"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="social-btn"
                 aria-label="Dribbble Profile"
                 title="Dribbble"
               >
                 <svg className="social-icon-svg" viewBox="0 0 24 24">
                   <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm10.163 11.025c-.237-.023-2.652-.257-5.184.778-.135-.306-.279-.613-.432-.919 3.011-1.393 4.225-3.086 4.316-3.218 1.029 1.002 1.583 2.115 1.3 3.359zm-2.476-4.697c-.126.155-1.353 1.62-4.186 2.946-1.344-2.463-2.839-4.57-3.003-4.798 1.83-.585 3.829-.441 5.496.486-.307 1.366 1.693 1.366 1.693 1.366zm-9.083-3.774c.164.225 1.678 2.347 3.024 4.823-3.906 1.155-7.464 1.144-7.79 1.143 1.077-2.673 2.99-4.839 4.766-5.966zm-7.986 7.446c.35.002 3.526-.007 7.275-1.077.245.503.475 1.011.688 1.523-4.707 1.488-8.887 4.908-9.043 5.039-1.045-1.542-1.229-3.499-.548-5.485.494-.001 1.628 0 1.628 0zm3.327 7.027c.189-.148 3.844-3.056 8.358-4.484 1.15 2.981 1.62 5.564 1.706 6.096-2.583 1.802-5.834 2.164-8.887 1.196-1.177-.808-1.177-2.808-1.177-2.808zm11.397.987c-.104-.619-.571-2.993-1.664-5.852 2.327-1.048 4.34-.863 4.545-.841-.301 2.825-1.351 5.253-2.881 6.693z" />
+                </svg>
+              </a>
+
+              {/* LinkedIn */}
+              <a
+                href="https://www.linkedin.com/in/summaiya-fatima-2940ab353/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-btn"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <svg className="social-icon-svg" viewBox="0 0 24 24">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                 </svg>
               </a>
             </div>
